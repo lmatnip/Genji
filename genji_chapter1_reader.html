@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>源氏物語 · The Tale of Genji — Chapter 1: Kiritsubo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c1812;
+    --ink-mid: #4a4438;
+    --ink-light: #7a7060;
+    --ink-faint: #b8ac98;
+    --paper: #f7f3ec;
+    --paper-warm: #ede8de;
+    --paper-card: #faf7f2;
+    --accent: #6b3a2a;
+    --accent-light: #c4956a;
+    --accent-faint: #ecdec8;
+    --gloss-bg: #f0ede4;
+    --gloss-border: #d4c9b0;
+    --serif-jp: 'Noto Serif JP', serif;
+    --serif-en: 'Cormorant Garamond', 'Noto Serif', Georgia, serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif-en);
+    min-height: 100vh;
+    line-height: 1.8;
+  }
+
+  /* Header */
+  .masthead {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .masthead::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 60px,
+      rgba(255,255,255,0.025) 60px,
+      rgba(255,255,255,0.025) 61px
+    );
+    pointer-events: none;
+  }
+  .masthead-jp {
+    font-family: var(--serif-jp);
+    font-size: 2.2rem;
+    font-weight: 300;
+    letter-spacing: 0.3em;
+    color: var(--accent-light);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  .masthead-en {
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(247,243,236,0.6);
+    display: block;
+    margin-bottom: 1.5rem;
+  }
+  .masthead-chapter {
+    font-size: 1.5rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--paper);
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .masthead-chapter-jp {
+    font-family: var(--serif-jp);
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: var(--accent-light);
+    letter-spacing: 0.15em;
+  }
+
+  /* Instructions banner */
+  .instructions {
+    background: var(--accent-faint);
+    border-bottom: 1px solid var(--accent-light);
+    padding: 0.75rem 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--ink-mid);
+    letter-spacing: 0.02em;
+  }
+
+  /* Main layout */
+  .main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+  }
+
+  /* Intro note */
+  .intro-note {
+    background: var(--paper-card);
+    border: 1px solid var(--gloss-border);
+    border-left: 3px solid var(--accent);
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2.5rem;
+    font-size: 0.9rem;
+    color: var(--ink-mid);
+    line-height: 1.7;
+  }
+  .intro-note strong { color: var(--ink); font-weight: 500; }
+
+  /* Section heading */
+  .section-heading {
+    font-family: var(--serif-en);
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--gloss-border);
+  }
+
+  /* Passage block */
+  .passage {
+    margin-bottom: 3rem;
+    background: var(--paper-card);
+    border: 1px solid var(--gloss-border);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .passage-number {
+    background: var(--ink);
+    color: var(--accent-light);
+    font-family: var(--serif-en);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.4rem 1rem;
+    display: inline-block;
+  }
+
+  .passage-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+
+  .col-jp {
+    padding: 1.5rem 1.75rem;
+    border-right: 1px solid var(--gloss-border);
+    background: var(--paper-card);
+  }
+
+  .col-en {
+    padding: 1.5rem 1.75rem;
+    background: var(--paper);
+  }
+
+  .col-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-bottom: 0.75rem;
+    font-weight: 400;
+  }
+
+  .jp-text {
+    font-family: var(--serif-jp);
+    font-size: 1.1rem;
+    font-weight: 300;
+    line-height: 2.2;
+    color: var(--ink);
+  }
+
+  /* Clickable words */
+  .word {
+    cursor: pointer;
+    position: relative;
+    border-bottom: 1px dotted var(--accent-light);
+    transition: background 0.15s, color 0.15s;
+    padding: 0 1px;
+    border-radius: 1px;
+  }
+  .word:hover, .word.active {
+    background: var(--accent-faint);
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  .en-text {
+    font-size: 1.05rem;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.85;
+    color: var(--ink-mid);
+    font-family: var(--serif-en);
+  }
+
+  .translator-credit {
+    font-size: 0.72rem;
+    color: var(--ink-faint);
+    letter-spacing: 0.05em;
+    margin-top: 0.75rem;
+    font-style: normal;
+  }
+
+  /* Gloss panel */
+  .gloss-panel {
+    border-top: 1px solid var(--gloss-border);
+    background: var(--gloss-bg);
+    padding: 1.25rem 1.75rem;
+    display: none;
+    animation: fadeIn 0.2s ease;
+  }
+  .gloss-panel.visible { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .gloss-word {
+    font-family: var(--serif-jp);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--accent);
+    margin-bottom: 0.2rem;
+  }
+
+  .gloss-reading {
+    font-size: 0.8rem;
+    color: var(--ink-light);
+    margin-bottom: 0.6rem;
+    font-style: italic;
+    letter-spacing: 0.05em;
+  }
+
+  .gloss-def {
+    font-size: 0.9rem;
+    color: var(--ink);
+    line-height: 1.65;
+    margin-bottom: 0.5rem;
+  }
+
+  .gloss-grammar {
+    font-size: 0.8rem;
+    color: var(--ink-light);
+    border-left: 2px solid var(--accent-light);
+    padding-left: 0.75rem;
+    margin-top: 0.5rem;
+    line-height: 1.6;
+  }
+
+  .gloss-close {
+    float: right;
+    background: none;
+    border: 1px solid var(--gloss-border);
+    color: var(--ink-mid);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+    cursor: pointer;
+    font-family: var(--serif-en);
+    letter-spacing: 0.05em;
+    border-radius: 1px;
+  }
+  .gloss-close:hover { background: var(--paper-warm); }
+
+  /* Vocabulary note */
+  .vocab-note {
+    background: var(--paper);
+    border: 1px solid var(--gloss-border);
+    border-radius: 2px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2rem;
+  }
+  .vocab-note h3 {
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    font-weight: 400;
+  }
+  .vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 0.75rem;
+  }
+  .vocab-item {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--ink-mid);
+  }
+  .vocab-item .jp { font-family: var(--serif-jp); font-size: 1rem; color: var(--ink); }
+  .vocab-item .reading { font-style: italic; color: var(--ink-light); font-size: 0.78rem; }
+
+  /* Footer */
+  footer {
+    background: var(--ink);
+    color: var(--ink-faint);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    line-height: 1.8;
+  }
+  footer a { color: var(--accent-light); text-decoration: none; }
+
+  @media (max-width: 700px) {
+    .passage-body { grid-template-columns: 1fr; }
+    .col-jp { border-right: none; border-bottom: 1px solid var(--gloss-border); }
+    .masthead-jp { font-size: 1.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <span class="masthead-jp">源氏物語</span>
+  <span class="masthead-en">The Tale of Genji · Murasaki Shikibu · c. 1008</span>
+  <span class="masthead-chapter">Chapter One: Kiritsubo</span>
+  <span class="masthead-chapter-jp">桐壺</span>
+</div>
+
+<div class="instructions">
+  Click any <span style="border-bottom: 1px dotted #c4956a; padding: 0 2px;">underlined word</span> in the Japanese text to see its reading, meaning, and grammatical notes.
+</div>
+
+<div class="main">
+
+  <div class="intro-note">
+    <strong>About this text.</strong> The Japanese on the left is the classical Heian text of <em>Genji Monogatari</em> (源氏物語), composed by Murasaki Shikibu around 1008 CE and in the public domain. The English on the right is Arthur Waley's 1925 translation, also public domain — beautiful but freely rendered; Waley sometimes condenses or interprets rather than translates literally. Classical Japanese (古文) differs from modern Japanese more than Chaucer differs from modern English: the grammar is highly inflected, honorific systems are elaborate, and the subject is frequently omitted. Grammatical notes in the glosses use standard classical Japanese terminology.
+  </div>
+
+  <div class="section-heading">I. The Emperor and Kiritsubo · 帝と桐壺</div>
+
+  <!-- PASSAGE 1 -->
+  <div class="passage" id="p1">
+    <span class="passage-number">Passage 1</span>
+    <div class="passage-body">
+      <div class="col-jp">
+        <div class="col-label">Classical Japanese · 古文</div>
+        <div class="jp-text">
+          <span class="word" data-gloss="izure">いづれ</span>の<span class="word" data-gloss="miyo">御時</span>にか、<span class="word" data-gloss="nyougo">女御</span>、<span class="word" data-gloss="koui">更衣</span><span class="word" data-gloss="amata">あまた</span><span class="word" data-gloss="saburahi">さぶらひ</span>たまひけるなかに、<span class="word" data-gloss="ito">いと</span><span class="word" data-gloss="yamugotonaki">やむごとなき</span><span class="word" data-gloss="kiwa">際</span>にはあらぬが、<span class="word" data-gloss="sugure">すぐれて</span><span class="word" data-gloss="tokimeki">時めき</span>たまふ<span class="word" data-gloss="arikeri">ありけり</span>。
+        </div>
+      </div>
+      <div class="col-en">
+        <div class="col-label">English · Arthur Waley (1925)</div>
+        <div class="en-text">
+          At the court of an Emperor (he lived it matters not when) there was among the many ladies of the Wardrobe and Chamber one who, though she was not of very high rank, enjoyed the full tide of His Majesty's favour.
+        </div>
+        <div class="translator-credit">Trans. Arthur Waley, <em>The Tale of Genji</em> (1925)</div>
+      </div>
+    </div>
+    <div class="gloss-panel" id="gloss-p1"></div>
+  </div>
+
+  <!-- PASSAGE 2 -->
+  <div class="passage" id="p2">
+    <span class="passage-number">Passage 2</span>
+    <div class="passage-body">
+      <div class="col-jp">
+        <div class="col-label">Classical Japanese · 古文</div>
+        <div class="jp-text">
+          <span class="word" data-gloss="hajime">はじめ</span>より「<span class="word" data-gloss="ware">我は</span>」と<span class="word" data-gloss="omoi">思ひ</span><span class="word" data-gloss="agari">上がり</span>たまへる<span class="word" data-gloss="okatakata">御方々</span>、<span class="word" data-gloss="mezamashi">めざましき</span>ものに<span class="word" data-gloss="otoshime">おとしめ</span><span class="word" data-gloss="sonemi">嫉み</span>たまふ。<span class="word" data-gloss="onaji">同じ</span>ほど、それより<span class="word" data-gloss="gerau">下臈</span>の<span class="word" data-gloss="koui">更衣</span>たちは、ましてやすからず。
+        </div>
+      </div>
+      <div class="col-en">
+        <div class="col-label">English · Arthur Waley (1925)</div>
+        <div class="en-text">
+          The great ladies of the Palace, each of whom had secretly hoped that she herself would be chosen, were filled with jealousy and resentment. The lesser ladies were even more discontented.
+        </div>
+        <div class="translator-credit">Trans. Arthur Waley, <em>The Tale of Genji</em> (1925)</div>
+      </div>
+    </div>
+    <div class="gloss-panel" id="gloss-p2"></div>
+  </div>
+
+  <!-- PASSAGE 3 -->
+  <div class="passage" id="p3">
+    <span class="passage-number">Passage 3</span>
+    <div class="passage-body">
+      <div class="col-jp">
+        <div class="col-label">Classical Japanese · 古文</div>
+        <div class="jp-text">
+          <span class="word" data-gloss="asayuu">朝夕</span>の<span class="word" data-gloss="miyazukae">宮仕へ</span>につけても、人の<span class="word" data-gloss="kokoro">心</span>をのみ<span class="word" data-gloss="ugokashi">動かし</span>、<span class="word" data-gloss="urami">恨み</span>を負ふ<span class="word" data-gloss="tsumori">積もり</span>にやありけむ、いと<span class="word" data-gloss="atsushi">篤しく</span>なりゆき、もの<span class="word" data-gloss="kokorobosoge">心細げ</span>に<span class="word" data-gloss="sato">里</span>がちなるを、いよいよ<span class="word" data-gloss="akazu">あかず</span><span class="word" data-gloss="aware">あはれ</span>なるものに<span class="word" data-gloss="omohoshite">思ほして</span>、人の<span class="word" data-gloss="soshiri">そしり</span>をも<span class="word" data-gloss="habakara">え憚ら</span>せたまはず。
+        </div>
+      </div>
+      <div class="col-en">
+        <div class="col-label">English · Arthur Waley (1925)</div>
+        <div class="en-text">
+          So great was the sheltering power of His Majesty's love that none dared openly molest her; but the looks that were cast upon her, barbed with jealousy and contempt, became too frequent to be disregarded; and so much did the constant wearing of this sorrow deprive her of her natural bloom that she was now far less beautiful than before, and was indeed so weakened and distraught that she was often obliged to stop away from Court.
+        </div>
+        <div class="translator-credit">Trans. Arthur Waley, <em>The Tale of Genji</em> (1925)</div>
+      </div>
+    </div>
+    <div class="gloss-panel" id="gloss-p3"></div>
+  </div>
+
+  <!-- PASSAGE 4 -->
+  <div class="passage" id="p4">
+    <span class="passage-number">Passage 4</span>
+    <div class="passage-body">
+      <div class="col-jp">
+        <div class="col-label">Classical Japanese · 古文</div>
+        <div class="jp-text">
+          <span class="word" data-gloss="karetachi">唐土</span>にも、かかることの<span class="word" data-gloss="okori">起こり</span>にこそ、<span class="word" data-gloss="yo">世</span>も<span class="word" data-gloss="midare">乱れ</span>、あしかりけれと、<span class="word" data-gloss="yayaya">やうやう</span><span class="word" data-gloss="amanejiku">あまねく</span><span class="word" data-gloss="nariyuku">なりゆけば</span>、いと<span class="word" data-gloss="itou">いとほしく</span>、みずからの<span class="word" data-gloss="togame">咎め</span>にもなりぬべき<span class="word" data-gloss="furumai">ふるまひ</span>なれど、<span class="word" data-gloss="taihen">大殿籠もり</span>たまひても、この<span class="word" data-gloss="kata">方</span>をば<span class="word" data-gloss="saki">まづ</span>まゐらせたまふ。
+        </div>
+      </div>
+      <div class="col-en">
+        <div class="col-label">English · Arthur Waley (1925)</div>
+        <div class="en-text">
+          The story of Yang Kwei-fei came to be told again; and though there was of course no real resemblance between the two cases, yet so exactly similar was the public excitement that the Lady of the Paulownia Chamber was called Yang Kwei-fei the Second — but this was by those who were anxious to find fault with her. The Emperor, though he felt that such a remarkable presentation could not be allowed to pass unnoticed, was so much in love with the lady that he was still unable to keep her at a distance.
+        </div>
+        <div class="translator-credit">Trans. Arthur Waley, <em>The Tale of Genji</em> (1925)</div>
+      </div>
+    </div>
+    <div class="gloss-panel" id="gloss-p4"></div>
+  </div>
+
+  <!-- PASSAGE 5 -->
+  <div class="passage" id="p5">
+    <span class="passage-number">Passage 5</span>
+    <div class="passage-body">
+      <div class="col-jp">
+        <div class="col-label">Classical Japanese · 古文</div>
+        <div class="jp-text">
+          <span class="word" data-gloss="chichi">父</span>の<span class="word" data-gloss="dainagon">大納言</span>は<span class="word" data-gloss="nakunari">亡くなり</span>て、<span class="word" data-gloss="haha">母</span><span class="word" data-gloss="kita">北の方</span>なむ、<span class="word" data-gloss="inishie">いにしへ</span>の<span class="word" data-gloss="yashiro">やむごとなき</span><span class="word" data-gloss="sugata">筋</span>にて、<span class="word" data-gloss="oya">親</span>うち<span class="word" data-gloss="soe">具し</span>、<span class="word" data-gloss="yoridokoro">世のおぼえ</span><span class="word" data-gloss="hanahana">はなやかなりし</span>ころほひの、<span class="word" data-gloss="omoiide">おもかげ</span>につけても、ましてしのばれたまふ<span class="word" data-gloss="kata">方々</span>多かり。
+        </div>
+      </div>
+      <div class="col-en">
+        <div class="col-label">English · Arthur Waley (1925)</div>
+        <div class="en-text">
+          Her father, the Lord Lieutenant of the Province, was dead. Her mother, a woman of good family, had done her best to give the girl a training in all the accomplishments usual at Court, so that though her position was not of the first brilliance, none could find fault with her breeding.
+        </div>
+        <div class="translator-credit">Trans. Arthur Waley, <em>The Tale of Genji</em> (1925)</div>
+      </div>
+    </div>
+    <div class="gloss-panel" id="gloss-p5"></div>
+  </div>
+
+  <!-- KEY VOCABULARY -->
+  <div class="vocab-note">
+    <h3>Key Classical Grammar Notes for This Chapter</h3>
+    <div class="vocab-grid">
+      <div class="vocab-item">
+        <span class="jp">〜けり</span><br>
+        <span class="reading">keri</span><br>
+        Narrative past auxiliary. Indicates a past event the narrator is reporting, often with a sense of discovery or reflection. Central to classical Japanese storytelling voice.
+      </div>
+      <div class="vocab-item">
+        <span class="jp">〜たまふ</span><br>
+        <span class="reading">tamahu</span><br>
+        Honorific auxiliary verb (尊敬語). Added after verbs to show respect for the subject — here typically the Emperor or high-ranking consorts. One of the most frequent elements in Genji.
+      </div>
+      <div class="vocab-item">
+        <span class="jp">が (接続助詞)</span><br>
+        <span class="reading">ga</span><br>
+        In classical Japanese, が does not always mean "but." Here it often functions as a subject marker or loose connector between noun phrases, linking attributes of the same person.
+      </div>
+      <div class="vocab-item">
+        <span class="jp">え〜ず</span><br>
+        <span class="reading">e...zu</span><br>
+        Potential negative construction: "cannot [verb]." え precedes the verb; ず/ぬ follows. E.g. え憚らせたまはず = "could not [deign to] hesitate."
+      </div>
+      <div class="vocab-item">
+        <span class="jp">〜げ</span><br>
+        <span class="reading">ge</span><br>
+        Suffix indicating appearance or seeming. もの心細げ = "appearing vaguely forlorn." Crucially, it shows how something seems to others, not inner state — a subtle narratorial distance.
+      </div>
+      <div class="vocab-item">
+        <span class="jp">〜にか (疑問)</span><br>
+        <span class="reading">ni ka</span><br>
+        Embedded question + ellipsis. いづれの御時にか = "In a certain reign [one knows not which]." The elided verb (ありけむ) is understood. A characteristic Heian opening gambit — elegant vagueness.
+      </div>
+      <div class="vocab-item">
+        <span class="jp">あはれ</span><br>
+        <span class="reading">aware</span><br>
+        Untranslatable aesthetic-emotional term: pathos, tender sadness, the feeling aroused by beauty that passes. Central concept in Heian literature; Motoori Norinaga called it the animating principle of all Genji.
+      </div>
+      <div class="vocab-item">
+        <span class="jp">里がち</span><br>
+        <span class="reading">sato-gachi</span><br>
+        がち suffix = "tending toward, often doing." 里 = home away from palace. So: "tending to stay at home [away from court]." A socially significant phrase — palace absence = loss of imperial favor.
+      </div>
+    </div>
+  </div>
+
+</div><!-- /main -->
+
+<footer>
+  Japanese text: <em>Genji Monogatari</em> (源氏物語), Murasaki Shikibu, c. 1008. Public domain. ·
+  English translation: Arthur Waley, <em>The Tale of Genji</em>, 1925. Public domain. ·
+  Grammatical glosses compiled for study purposes. ·
+  For deeper annotation see <a href="https://genji.auburn.edu" target="_blank">genji.auburn.edu</a> (Chris Kern) and Royall Tyler's annotated translation (Viking, 2001).
+</footer>
+
+<script>
+const glossData = {
+  izure: {
+    word: "いづれ",
+    reading: "izure",
+    def: "Which; whichever; some (unspecified). Here: 'a certain [reign].' The indefinite use creates deliberate vagueness — the story is set in a plausible but unnamed past.",
+    grammar: "Pronoun of indefinite reference. Combined with にか and an elided verb (ありけむ), it produces the famous floating opening: 'In a certain reign, one knows not when.'"
+  },
+  miyo: {
+    word: "御時",
+    reading: "on-toki / mi-toki",
+    def: "Reign; era; time. 御 (on/mi) is an honorific prefix. 時 = time, era.",
+    grammar: "御 + 時 = honorific compound noun. The honorific prefix 御 attaches to nouns associated with the Emperor or imperial context."
+  },
+  nyougo: {
+    word: "女御",
+    reading: "nyōgo",
+    def: "Consort; a high-ranking lady in the Emperor's service, below only the Empress (中宮). Waley translates this as 'ladies of the Wardrobe.'",
+    grammar: "Compound noun: 女 (woman) + 御 (august/imperial). A specific Heian court rank, above 更衣 (kōi)."
+  },
+  koui: {
+    word: "更衣",
+    reading: "kōi",
+    def: "Intimate; a lady in imperial service of lower rank than 女御 (nyōgo). Kiritsubo holds this rank — her lower status is crucial to the plot's political tension.",
+    grammar: "Compound noun: 更 (change) + 衣 (robe) — originally referred to assisting with the Emperor's robing. Over time became a court rank designation."
+  },
+  amata: {
+    word: "あまた",
+    reading: "amata",
+    def: "Many; numerous. A classical word largely replaced in modern Japanese by 多く (ōku) or たくさん (takusan).",
+    grammar: "Classical adverb of quantity. Modifies さぶらひたまひける here, indicating there were many ladies serving."
+  },
+  saburahi: {
+    word: "さぶらひ",
+    reading: "saburahi",
+    def: "To serve; to be present (politely). A humble/polite verb used for those in attendance on superiors. Modern equivalent: 侍る (haberu) or more distantly います (imasu).",
+    grammar: "Ren'yōkei (continuative form) of さぶらふ, a polite verb of presence/service. The -i ending here connects to the auxiliary たまひける."
+  },
+  ito: {
+    word: "いと",
+    reading: "ito",
+    def: "Very; extremely. When paired with a negative, it softens to 'not particularly.' Here: いとやむごとなき際にはあらぬ = 'not particularly high-ranking.'",
+    grammar: "Classical adverb of degree. Equivalent of modern とても (totemo), but crucially shifts meaning in negative contexts — 'not at all' or 'not particularly.'"
+  },
+  yamugotonaki: {
+    word: "やむごとなき",
+    reading: "yamugotonaki",
+    def: "Of the highest rank; distinguished; exalted. Literally: 'not to be set aside' (やむ = stop/cease + こと = thing + なき = without). Applied to persons and things of irreplaceable importance.",
+    grammar: "Rentaikei (attributive form) of やむごとなし — classical adjective. The -なき ending is the rentaikei (modifying noun form) of なし (non-existence). Modifies 際 (rank)."
+  },
+  kiwa: {
+    word: "際",
+    reading: "kiwa",
+    def: "Rank; social level; standing. Also: edge, border — here in the sense of one's social position or station.",
+    grammar: "Noun. In this context it denotes court rank. いとやむごとなき際にはあらぬ = 'not being of particularly high rank' — the key social fact establishing the conflict."
+  },
+  sugure: {
+    word: "すぐれて",
+    reading: "sugurete",
+    def: "Exceedingly; outstandingly; in a superior manner. From すぐる (to excel, surpass).",
+    grammar: "Te-form (gerundive) of すぐる, functioning adverbially here. Modifies 時めき: she 'exceedingly thrived' in the Emperor's favor."
+  },
+  tokimeki: {
+    word: "時めき",
+    reading: "tokimeki",
+    def: "To prosper; to thrive; to enjoy favor. Literally 'to be in a good moment.' For a palace lady, this means enjoying the Emperor's love and attention.",
+    grammar: "Ren'yōkei of 時めく — a compound of 時 (time/moment) + めく (to have the quality of). The subject here is Kiritsubo, though the Emperor's love is the implied cause — typical Heian indirect expression."
+  },
+  arikeri: {
+    word: "ありけり",
+    reading: "arikeri",
+    def: "There was; existed. The combination あり + けり marks narrative past — an event the narrator relates as established fact, often with a reflective or discovered quality.",
+    grammar: "あり (to be/exist, shūshikei form) + けり (narrative past auxiliary). けり is one of the key auxiliary verbs in classical Japanese narrative, marking stories told in retrospect."
+  },
+  hajime: {
+    word: "はじめ",
+    reading: "hajime",
+    def: "Beginning; from the start. はじめより = 'from the very beginning.' The implication: these ladies had expected the Emperor's favor before Kiritsubo's rise.",
+    grammar: "Noun used adverbially with the postpositional particle より (from). A common temporal construction in classical prose."
+  },
+  ware: {
+    word: "我は",
+    reading: "ware wa",
+    def: "I [am the one]; me. The implied thought is '我は [chosen/favored]' — an elliptical proud claim. The proud ladies each privately thought 'it should be me.'",
+    grammar: "我 (first-person pronoun, classical) + は (topic marker). The ellipsis of the predicate (思し召し = to be thought of/chosen) is typical Heian narrative shorthand."
+  },
+  omoi: {
+    word: "思ひ",
+    reading: "omoi",
+    def: "To think; to feel; to believe. One of the most frequently used psychological verbs in Genji — the narrator constantly tracks interior states.",
+    grammar: "Ren'yōkei of 思ふ (to think). Connects to 上がり in compound verb 思ひ上がる (to think highly of oneself; to be proud/arrogant)."
+  },
+  agari: {
+    word: "上がり",
+    reading: "agari",
+    def: "思ひ上がる as compound: to be puffed up with pride; to have an elevated opinion of oneself. The great ladies 'pridefully thought [it should be me].'",
+    grammar: "Ren'yōkei of 上がる (to rise). In compound with 思ひ: 思ひ上がる = to be arrogant/presumptuous. A compound verb of internal pride."
+  },
+  okatakata: {
+    word: "御方々",
+    reading: "o-kata-gata",
+    def: "The ladies [of high rank]; 'those persons.' 方 (kata) = person (polite), 々 = plural reduplication marker. The honorific 御 signals these are persons of status.",
+    grammar: "御 (honorific prefix) + 方 (polite noun for 'person/lady') + 々 (plural marker). Refers to the high-ranking consorts who had expected imperial favor."
+  },
+  mezamashi: {
+    word: "めざましき",
+    reading: "mezamashiki",
+    def: "Outrageous; presumptuous; unexpectedly offensive. From 目覚む (to wake the eyes = to astonish). Here: the ladies regard Kiritsubo as an outrageous interloper.",
+    grammar: "Rentaikei of classical adjective めざまし. The -き ending is the classical attributive form (modern would be めざましい). Modifies もの (thing/person) — 'an outrageous creature.'"
+  },
+  otoshime: {
+    word: "おとしめ",
+    reading: "otoshime",
+    def: "To look down upon; to disparage; to treat with contempt. From 落とす (to drop/demean) + しむ (causative).",
+    grammar: "Ren'yōkei of おとしむ, a classical verb meaning to disparage or belittle. Connects with 嫉み in a compound action: 'to disparage and be jealous of.'"
+  },
+  sonemi: {
+    word: "嫉み",
+    reading: "sonemi",
+    def: "Jealousy; envy. From 嫉む (sonemu) — to be jealous, to envy. A key emotional vocabulary word in Genji's world of court rivalry.",
+    grammar: "Ren'yōkei of 嫉む (to envy/be jealous). 嫉み with たまふ: 'deigned to be jealous' — the honorific shows the high-ranking ladies as subjects."
+  },
+  onaji: {
+    word: "同じ",
+    reading: "onaji",
+    def: "Same; equal. 同じほど = 'of the same level/rank [as Kiritsubo].' Here setting up the comparison between Kiritsubo's equals and her inferiors.",
+    grammar: "Classical adjective used attributively. 同じほど = 'those of the same degree/rank.' ほど = degree, extent, level."
+  },
+  gerau: {
+    word: "下臈",
+    reading: "gerō",
+    def: "Lower-ranked [ladies]; those of inferior standing. A Sino-Japanese compound originally from Buddhist priestly ranking, adopted into courtly social vocabulary.",
+    grammar: "Compound noun: 下 (below) + 臈 (rank/years in service, from Buddhist usage). Contrasts with 上臈 (jōrō, high-ranking). Indicates the even lower-ranking Intimates below Kiritsubo."
+  },
+  asayuu: {
+    word: "朝夕",
+    reading: "asa-yū",
+    def: "Morning and evening; constantly; day in and day out. A compound indicating continuous, regular activity.",
+    grammar: "Compound noun used adverbially: 朝 (morning) + 夕 (evening). につけても = 'even in connection with' — 'even in her regular palace service.'"
+  },
+  miyazukae: {
+    word: "宮仕へ",
+    reading: "miyazukai",
+    def: "Palace service; court attendance. The formal service rendered by ladies to the Emperor. Kiritsubo's constant presence at court (宮仕へ) was itself a source of resentment.",
+    grammar: "Compound: 宮 (palace/imperial) + 仕へ (service). A nominal form of 仕ふ (to serve). The particle につけても = 'even in the context of' — marking her routine attendance as provocative."
+  },
+  kokoro: {
+    word: "心",
+    reading: "kokoro",
+    def: "Heart; mind; feelings; spirit. One of the most semantically rich words in classical Japanese, encompassing emotion, intention, and inner life simultaneously.",
+    grammar: "Core noun. 人の心をのみ動かし: 'stirring nothing but [other] people's hearts [to jealousy/resentment].' のみ = only/nothing but; 動かし = causative/active stirring."
+  },
+  ugokashi: {
+    word: "動かし",
+    reading: "ugokashi",
+    def: "To move; to stir (someone's feelings). Here: Kiritsubo's presence constantly stirred up resentment and agitation in those around her — not admiration.",
+    grammar: "Ren'yōkei of 動かす (to move/stir). A transitive verb: 心を動かす = to move [someone's] heart. The object is 人の心 (others' hearts)."
+  },
+  urami: {
+    word: "恨み",
+    reading: "urami",
+    def: "Grudge; resentment; spite; accumulated bitterness. 恨みを負ふ = to bear/carry resentment — metaphor of Kiritsubo bearing others' spite as a physical weight.",
+    grammar: "Noun form of 恨む (to resent, bear a grudge). 恨みを負ふ積もり: 'the accumulated weight of bearing [others'] resentment' — にやありけむ marks this as the narrator's conjecture."
+  },
+  tsumori: {
+    word: "積もり",
+    reading: "tsumori",
+    def: "Accumulation; a piling up. 恨みを負ふ積もり = 'the accumulated weight of bearing grudges.' The image suggests a physical burden growing heavier over time.",
+    grammar: "Noun form of 積もる (to accumulate, pile up). にやありけむ: a conjectural parenthetical by the narrator — 'perhaps it was because of...'"
+  },
+  atsushi: {
+    word: "篤しく",
+    reading: "atsushiku",
+    def: "Gravely ill; seriously unwell. From 篤い (atsui) meaning thick/serious — here applied to illness. A classical medical/descriptive term.",
+    grammar: "Ren'yōkei (adverbial form) of 篤し, a classical adjective. Adverbially modifies なりゆき: 'becoming [more and more] gravely ill.' The -く ending is the adverbial form of -し adjectives."
+  },
+  kokorobosoge: {
+    word: "心細げ",
+    reading: "kokorobosoge",
+    def: "Appearing faint-hearted; looking forlorn; seeming lonely and anxious. A compound of 心細い (lonely/anxious) + げ (seeming/appearing).",
+    grammar: "心細し (to feel forlorn/desolate) + げ (suffix indicating outward appearance). Crucially, げ marks how she appears to observers, not necessarily her inner state — a typical Heian narratorial distance. Modern: 心細そう."
+  },
+  sato: {
+    word: "里",
+    reading: "sato",
+    def: "Home; one's private residence away from the palace. A lady's 里 was her family home in the capital. Spending time there meant reduced presence at court — socially significant.",
+    grammar: "Noun. 里がちなる: 里 + がち (suffix: 'tending to, often'). 里がち = 'frequently at home [away from court].' The particle を marks this condition as the object of the Emperor's emotional response."
+  },
+  akazu: {
+    word: "あかず",
+    reading: "akazu",
+    def: "Insufficiently; not enough; insatiably. From 飽く (aku) = to be satisfied/sated. あかず = 'unable to have enough of.' あかずあはれ = 'an inexhaustible source of pathos.'",
+    grammar: "Negative adverbial form of 飽く (to be sated). あかず + あはれ: 'pitiable beyond what one can ever get enough of' — the Emperor finds her sad condition paradoxically intensifies his attachment."
+  },
+  aware: {
+    word: "あはれ",
+    reading: "aware",
+    def: "The central aesthetic-emotional term of Heian literature. Encompasses: pathos, tender sadness, the ache of beauty tinged with transience, sympathetic feeling. Motoori Norinaga (18th c.) called 'mono no aware' (the pathos of things) the animating spirit of Genji.",
+    grammar: "Classical adjective/noun. あはれなるものに思ほして = 'thinking of [her] as something deeply moving/pitiable.' Rentaikei form あはれなる modifies もの (thing/person)."
+  },
+  omohoshite: {
+    word: "思ほして",
+    reading: "omohoshite",
+    def: "To think; to feel — honorific form. 思ほす (omōsu) is an honorific version of 思ふ (to think/feel), used when the subject is the Emperor.",
+    grammar: "Te-form (gerundive) of 思ほす — an honorific verb reserved for emperors and deities. The plain 思ふ would be used for ordinary subjects. The -して ending continues the action to the next clause."
+  },
+  soshiri: {
+    word: "そしり",
+    reading: "soshiri",
+    def: "Criticism; censure; slander; reproach. 人のそしり = 'the criticism of people [at court].' The Emperor cannot heed public censure of his inappropriate attachment.",
+    grammar: "Noun form of そしる (to criticize/slander). 人のそしりをも = 'even the criticism of others' — をも: emphatic particle combination (をも = 'even [the object]')."
+  },
+  habakara: {
+    word: "え憚ら",
+    reading: "e habakara",
+    def: "え〜ず = potential negative: 'cannot [verb].' 憚る (habakaru) = to hesitate, to restrain oneself out of deference or caution. え憚らせたまはず = 'could not bring himself to restrain [himself].'",
+    grammar: "え (potential negative marker) + 憚ら (mizenkei/irrealis of 憚る) + せたまはず (negative honorific auxiliary). せ is causative; たまは is honorific; ず is classical negative. Entire construction: '[He] could not deign to hold back.'"
+  },
+  chichi: {
+    word: "父",
+    reading: "chichi",
+    def: "Father. Kiritsubo's father was a Grand Counselor (大納言, dainagon) who died before the story begins, leaving her without the family political backing that other ladies possessed.",
+    grammar: "Noun. The absence of a living father is narratively significant: in Heian court society, a woman's rank and safety depended heavily on paternal political power."
+  },
+  dainagon: {
+    word: "大納言",
+    reading: "dainagon",
+    def: "Grand Counselor — a high advisory rank in the imperial government, but not as powerful as Minister (大臣). The fact that Kiritsubo's father held this rank but is now dead explains her political vulnerability.",
+    grammar: "Compound title: 大 (great) + 納言 (counselor, literally 'one who receives words'). A major court rank below 大臣 (Minister) but above 中納言 (Middle Counselor)."
+  },
+  nakunari: {
+    word: "亡くなり",
+    reading: "nakunari",
+    def: "To have passed away; to have died. 亡くなる (nakunaru) is a respectful euphemism for death. The -て form (亡くなりて) continues to the next clause.",
+    grammar: "Ren'yōkei of 亡くなる. The -て ending (亡くなりて) is the classical te-form connecting to the next clause: 'her father having died, and her mother...'"
+  },
+  haha: {
+    word: "母",
+    reading: "haha",
+    def: "Mother. Kiritsubo's mother plays a significant role — she raises Genji after Kiritsubo's death, embodying the devoted maternal figure who cannot fully substitute for imperial protection.",
+    grammar: "Noun (plain, non-honorific form). Contrasts with the more formal 御母 or おん母 that would be used for imperial mothers."
+  },
+  kita: {
+    word: "北の方",
+    reading: "kita no kata",
+    def: "The wife; the lady of the north [quarters]. A conventional term for a nobleman's principal wife — the 'North Wing' of a Heian mansion was the wife's residence.",
+    grammar: "Compound: 北 (north) + の (possessive/attributive particle) + 方 (direction/person). A euphemistic title for 'principal wife' based on the architectural convention of Heian domestic space."
+  },
+  inishie: {
+    word: "いにしへ",
+    reading: "inishie",
+    def: "The old days; ancient times; the past. Here modifying やむごとなき筋 — 'of ancient distinguished lineage.'",
+    grammar: "Classical noun for 'the past/old times.' Often used nostalgically. Here it establishes that the family has old, respectable blood even if current political power has waned."
+  },
+  yashiro: {
+    word: "やむごとなき",
+    reading: "yamugotonaki",
+    def: "Distinguished; of high standing. Same word as earlier (やむごとなき際). Here applied to 筋 (lineage/bloodline): 'of distinguished ancient lineage.'",
+    grammar: "Rentaikei of やむごとなし. Repeated from the opening passage — now applied to family background rather than court rank, adding nuance: she has good blood but insufficient power."
+  },
+  sugata: {
+    word: "筋",
+    reading: "suji",
+    def: "Lineage; line of descent; bloodline. 古い筋 = 'old lineage.' Kiritsubo's mother comes from a distinguished old family — hence the daughter's refinement — but the family's political influence has declined.",
+    grammar: "Noun: 筋 = line, thread, lineage. やむごとなき筋 = 'a distinguished bloodline.' The compound sets up the irony: good breeding without adequate political backing."
+  },
+  oya: {
+    word: "親",
+    reading: "oya",
+    def: "Parent(s). 親うち具し: 'having both parents' — meaning the mother was raised in a complete and supportive household, which prepared her to give Kiritsubo a proper education.",
+    grammar: "Noun. 親うち具し is a classical phrase meaning 'with parents in attendance' or 'raised with proper parental care.' うち is an intensifying prefix; 具し = past of 具す (to be equipped with)."
+  },
+  soe: {
+    word: "具し",
+    reading: "gushi",
+    def: "To have; to be equipped with; to have in attendance. 親うち具し = '[she was] raised with [the presence of] parents.' Establishes the mother's proper upbringing.",
+    grammar: "Ren'yōkei of 具す (to be furnished with, to have with one). Classical verb, more formal and comprehensive than modern 持つ."
+  },
+  yoridokoro: {
+    word: "世のおぼえ",
+    reading: "yo no oboye",
+    def: "Reputation in the world; one's standing in society. おぼえ = memory, reputation, what people remember of you. 世のおぼえはなやかなりし = 'when [her] worldly reputation was brilliant/flourishing.'",
+    grammar: "世 (world/society) + の (possessive) + おぼえ (reputation, from おぼゆ = to be remembered/perceived). The phrase is temporal: 'in the time when [her] reputation was at its height.'"
+  },
+  hanahana: {
+    word: "はなやかなりし",
+    reading: "hanayakanarihi",
+    def: "Was brilliant; was splendid; was flourishing. はなやか = bright, splendid, showy (in an elegant sense). The -し ending is past tense.",
+    grammar: "Ren'yōkei of はなやかなり (a ナリ adjective: brilliant/splendid) + past auxiliary き in rentaikei form し. The whole phrase は なやかなりし is a relative clause modifying ころほひ (time/period)."
+  },
+  omoiide: {
+    word: "おもかげ",
+    reading: "omokage",
+    def: "Image; remembered face; lingering impression. Here: the memory of how things once were (the mother's flourishing era) intensifies the Emperor's longing for Kiritsubo.",
+    grammar: "Noun: おも (face, surface) + かげ (shadow, reflection). A word for the mental image or ghostly impression of something — a key term in Genji's meditation on absence and memory."
+  },
+  togame: {
+    word: "咎め",
+    reading: "togame",
+    def: "Blame; censure; reproach. みずからの咎め = 'one's own blame' — the Emperor recognizes his behavior is scandalous and potentially a stain on his own reputation.",
+    grammar: "Noun form of 咎む (to blame, reproach). みずから = oneself (reflexive pronoun, classical). The Emperor is aware his actions 'will become a cautionary tale for the world.'"
+  },
+  furumai: {
+    word: "ふるまひ",
+    reading: "furumai",
+    def: "Behavior; conduct; manner of acting. The Emperor acknowledges his behavior (his open preference for Kiritsubo) is potentially shameful and historically dangerous.",
+    grammar: "Noun form of ふるまふ (to behave, conduct oneself). なれど = classical concessive: 'even though [it is such behavior].' The concession continues: he cannot stop himself."
+  },
+  taihen: {
+    word: "大殿籠もり",
+    reading: "ō-tono-gomori",
+    def: "The honorific term for the Emperor retiring [to his chambers]; going to sleep. A highly elevated circumlocution — the Emperor's sleep is too important to name plainly.",
+    grammar: "御 + 殿籠もり: an elaborate honorific compound for imperial sleep/retirement. 殿籠もる = to retire to one's chamber. Even private activities of the Emperor require honorific language in Genji."
+  },
+  kata: {
+    word: "方",
+    reading: "kata",
+    def: "Person; direction; side. この方 = 'this person/lady' — referring to Kiritsubo. Even in sleep, the Emperor summons her first among his ladies.",
+    grammar: "Polite noun for 'person.' この方をばまづまゐらせたまふ: 'he first had this lady summoned' — をば = emphatic topic marker; まゐらせ = causative of humble verb まゐる (to go/come [humbly]); たまふ = honorific."
+  },
+  saki: {
+    word: "まづ",
+    reading: "mazu",
+    def: "First; before anything else; above all. まづまゐらせたまふ = 'first had [her] summoned.' Even knowing it will cause scandal, the Emperor always chooses Kiritsubo first.",
+    grammar: "Classical adverb of priority/sequence. Equivalent of modern まず. The word's placement emphasizes that despite all political pressure, his first thought is always her."
+  },
+  karetachi: {
+    word: "唐土",
+    reading: "morokoshi",
+    def: "China; the Tang dynasty realm. A Heian word for China (lit. 'the land of Tang'). The reference is to the story of Yang Guifei (楊貴妃) and Emperor Xuanzong — a famous example of an Emperor ruined by love for a low-ranking woman.",
+    grammar: "Noun: 唐 (Tang/China) + 土 (land/earth). The allusion to Yang Guifei is central — Heian readers would immediately recognize the parallel and its catastrophic precedent. Waley makes this subtext explicit in his translation."
+  },
+  okori: {
+    word: "起こり",
+    reading: "okori",
+    def: "Cause; origin; what set things in motion. かかることの起こり = 'the cause of such matters [disorder].' The allusion: Yang Guifei's story shows how a ruler's infatuation destabilizes the realm.",
+    grammar: "Noun form of 起こる (to occur, arise). かかること = 'such things/events' — refers to the kind of imperial infatuation that causes political chaos, as in Tang China."
+  },
+  yo: {
+    word: "世",
+    reading: "yo",
+    def: "The world; society; the realm; the age. 世も乱れ = 'the realm also fell into disorder.' One of the richest nouns in classical Japanese — encompasses political order, social world, and lived time.",
+    grammar: "Core noun with enormous semantic range. も = 'also' — implying disorder was one consequence among others. The conditional/result clause: '[it was because of such things that] the world fell into chaos.'"
+  },
+  midare: {
+    word: "乱れ",
+    reading: "midare",
+    def: "Disorder; upheaval; confusion. 世も乱れ = 'the world/realm too fell into disorder.' Political disorder caused by a ruler's inappropriate love — the Yang Guifei cautionary tale.",
+    grammar: "Ren'yōkei of 乱る (to become disordered). The -e form here connects to the result clause. あしかりけれ follows: 'things were bad' — the remembered lesson of Chinese history."
+  },
+  yayaya: {
+    word: "やうやう",
+    reading: "yauyau",
+    def: "Gradually; little by little; by degrees. A common classical adverb of gradual process. Modern: だんだん or 徐々に.",
+    grammar: "Classical adverb. やうやうあまねくなりゆけば = 'as [this comparison] gradually spread widely' — as the court's gossip comparing the situation to Yang Guifei's story became common knowledge."
+  },
+  amanejiku: {
+    word: "あまねく",
+    reading: "amaneku",
+    def: "Widely; throughout; universally. The rumor/comparison 'spread widely' — becoming public knowledge throughout the court.",
+    grammar: "Adverbial form of あまねし (widespread, universal). Modifies なりゆけば: 'as it became widely [known].' The -く ending is the classical adverbial form of -し adjectives."
+  },
+  nariyuku: {
+    word: "なりゆけば",
+    reading: "nariyukeba",
+    def: "As it came to be; as things progressed. A compound of なる (to become) + ゆく (to go/proceed) — indicating a gradual development over time.",
+    grammar: "Izenkei (hypothetical/conditional) of なりゆく + ば (conditional particle): 'because/as [this situation] gradually came to pass.' The result is the Emperor's awareness of scandal."
+  },
+  itou: {
+    word: "いとほしく",
+    reading: "itōshiku",
+    def: "Pitiful; pitiable; causing tender concern. Can mean both 'pitiful [to others]' and 'of concern.' Here: the situation is pitiable/scandalous — the Emperor's own conduct becomes a matter of concern.",
+    grammar: "Adverbial form (-く) of いとほし, a classical adjective. いとほしく: 'in a pitiable/concerning manner.' みずからの咎めにもなりぬべき: 'likely to become one's own blame' — the Emperor risks his own reputation."
+  }
+};
+
+let activePanel = null;
+let activeWord = null;
+
+document.querySelectorAll('.word').forEach(function(el) {
+  el.addEventListener('click', function(e) {
+    e.stopPropagation();
+    const key = this.dataset.gloss;
+    const data = glossData[key];
+    if (!data) return;
+
+    const passage = this.closest('.passage');
+    const panelId = 'gloss-' + passage.id;
+    const panel = document.getElementById(panelId);
+
+    if (activeWord) activeWord.classList.remove('active');
+    if (activePanel && activePanel !== panel) {
+      activePanel.classList.remove('visible');
+      activePanel.innerHTML = '';
+    }
+
+    if (activePanel === panel && activeWord === this) {
+      panel.classList.remove('visible');
+      panel.innerHTML = '';
+      activePanel = null;
+      activeWord = null;
+      return;
+    }
+
+    this.classList.add('active');
+    activeWord = this;
+    activePanel = panel;
+
+    panel.innerHTML =
+      '<button class="gloss-close" onclick="closeGloss()">close ×</button>' +
+      '<div class="gloss-word">' + data.word + '</div>' +
+      '<div class="gloss-reading">' + data.reading + '</div>' +
+      '<div class="gloss-def">' + data.def + '</div>' +
+      '<div class="gloss-grammar">' + data.grammar + '</div>';
+
+    panel.classList.add('visible');
+
+    setTimeout(function() {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }, 50);
+  });
+});
+
+function closeGloss() {
+  if (activePanel) {
+    activePanel.classList.remove('visible');
+    activePanel.innerHTML = '';
+    activePanel = null;
+  }
+  if (activeWord) {
+    activeWord.classList.remove('active');
+    activeWord = null;
+  }
+}
+
+document.addEventListener('click', function() {
+  closeGloss();
+});
+</script>
+</body>
+</html>
