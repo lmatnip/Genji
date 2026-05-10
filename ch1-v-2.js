@@ -1,0 +1,24 @@
+window.GENJI_PAGE = {
+  id: "ch1-v-2",
+  section_label:    "V. Kiritsubo's Funeral (2)",
+  section_label_jp: "桐壺の葬儀",
+  intro: "",
+  passages: [
+    {
+      jp: '<span class="word" data-gloss="kagiri2">限り</span>あれば、例の作法に修めたてまつるを、母北の方、同じ<span class="word" data-gloss="kemuri">煙</span>にのぼりなむと、泣きこがれたまひて、御送りの女房の車に慕ひ乗りたまひて、<span class="word" data-gloss="otagi">愛宕</span>といふ所にいといかめしうその作法したるに、おはし着きたる心地、いかばかりかはありけむ。「むなしき御骸を見る見る、なほおはするものと思ふが、いとかひなければ、灰になりたまはむを見たてまつりて、今は亡き人と、<span class="word" data-gloss="hitaburu">ひたぶるに</span>思ひなりなむ」と、さかしうのたまひつれど、<span class="word" data-gloss="marobitatame">車よりも落ちぬべうまろびたまへば</span>、さは思ひつかしと、人々もてわづらひきこゆ。',
+      en: "The funeral rites were performed according to the custom of the time, and so all was soon over. The mother of the dead lady had asked permission to go to the ceremony, and arrived just as it was at its height. 'It is all so strange and terrible,' she said; 'I thought I could not believe she was really dead till I saw her lying there. Yet now I feel I shall not wholly believe it till I have seen the smoke of the burning.' So she went to Toribe Moor, where the business was transacted and wept so bitterly that her ladies feared she had gone out of her mind.",
+    }
+  ],
+  glosses: {
+    kagiri2: { word:"限り", reading:"kagiri", def:"Rules; regulations; prescribed rites. 限りあれば、例の作法に = 'because there were rules, according to the customary rites.' The final appearance of the chapter's keyword: even in death, 限り governs. The Emperor cannot give Kiritsubo more than her rank-prescribed rites.", grammar:"The word 限り has appeared throughout the chapter marking every constraint on the Emperor's will. Here it governs the funeral itself — 例の作法 ('customary rites') means only what her rank entitles her to, nothing more extravagant. Kern reads this as the narrator's pointed comment." },
+    kemuri: { word:"煙", reading:"kemuri", def:"Smoke; the smoke of cremation. 同じ煙にのぼりなむ = 'I wish to rise on the same smoke' — to die and be cremated with her daughter. Cremation smoke rising to the sky was a Heian poetic image for the departed soul.", grammar:"Noun. 泣きこがれたまひて: 泣く (weep) + こがれる (yearn/smolder) — a 縁語 (associated word) with 煙 (smoke), since こがれる can mean to be consumed by fire as well as to yearn. The poetic resonance is intentional." },
+    otagi: { word:"愛宕", reading:"otagi", def:"Toribeno; the cremation ground northeast of the Heian capital (modern Kyoto). The site where bodies were cremated. おはし着きたる心地、いかばかりかはありけむ = 'what must her feelings have been when she arrived there?'", grammar:"A proper place name. いかばかりかはありけむ: 'how much [feeling] must there have been?' — a rhetorical question inviting the reader's imagination. The narrator asks rather than tells, a characteristically Heian technique." },
+    hitaburu: { word:"ひたぶるに", reading:"hitaburuni", def:"Earnestly; wholeheartedly; resolutely. ひたぶるに思ひなりなむ = 'let me earnestly come to believe [she is dead].' The mother has resolved to witness the cremation in order to force herself to accept the reality of her daughter's death.", grammar:"Adverb: ひたぶる = wholehearted, single-minded. に = adverbial particle. 思ひなりなむ: 思ひ + なる (to become) + なむ (volitional): 'let me come to think/believe.' Her stated composure (さかしうのたまひつれど = 'she said composedly') immediately collapses." },
+    marobitatame: { word:"車よりも落ちぬべうまろびたまへば", reading:"kuruma yori mo ochinu beu marobiTamaHeba", def:"'Since she stumbled and nearly fell from the cart.' まろぶ = to stumble, roll, tumble. The mother's stated composure instantly dissolves into physical collapse — she nearly falls from the cart.", grammar:"落ちぬべう: 落ちぬ (perfective/near-completion) + べう (probability, adverbial form): 'about to fall, on the verge of falling.' まろびたまへば: まろびたまふ (stumbling, honorific) + ば (because/since). さは思ひつかし: 'I thought so!' — the ladies' unsurprised response." },
+  },
+  grammar_notes: [
+    { jp:"同じ煙にのぼりなむ", reading:"onaji kemuri ni nobori namu", note:"'I wish to rise on the same smoke [as my daughter].' なむ here is the volitional particle expressing strong personal wish. The mother wants to die with her daughter — a powerful expression of maternal grief that the Heian reader would recognize as both admirable and alarming." },
+    { jp:"さかしうのたまひつれど", reading:"sakashiu notamaHituredo", note:"'She said [it] composedly/sensibly, but.' さかしう = composedly, rationally (from さかし: sensible, collected). のたまひつれど: のたまふ (honorific say) + つれ (perfective izenkei) + ど (concessive: 'although'). The contrast between her composed words and her physical collapse is the passage's emotional pivot." },
+    { jp:"さは思ひつかし", reading:"sa wa omohitukasi", note:"'I thought so!' A colloquial expression of unsurprised recognition. The ladies had expected this — her collapse was predictable. The short, almost dry response from the attendants gives the scene an unexpected moment of human realism." },
+  ],
+};

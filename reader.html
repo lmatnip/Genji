@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>源氏物語 · The Tale of Genji</title>
+<link rel="stylesheet" href="genji.css">
+</head>
+<body>
+
+<div class="masthead" id="masthead">
+  <span class="masthead-jp">源氏物語</span>
+  <span class="masthead-sub">The Tale of Genji · Murasaki Shikibu · c. 1008</span>
+  <span class="masthead-section" id="mast-section"></span>
+  <span class="masthead-section-jp" id="mast-section-jp"></span>
+</div>
+
+<div class="breadcrumb" id="breadcrumb">
+  <a href="index.html">Contents</a>
+  <span class="sep">›</span>
+  <span id="bc-chapter"></span>
+  <span class="sep" id="bc-sep2">›</span>
+  <span id="bc-section"></span>
+</div>
+
+<div class="hint-bar">
+  Click any <span>underlined word</span> in the Japanese text to see its reading, meaning, and grammatical notes.
+</div>
+
+<div class="main" id="main-content">
+  <div id="section-label" class="section-label"></div>
+  <div id="intro-area"></div>
+  <div id="passages-area"></div>
+  <div id="grammar-area"></div>
+  <div class="page-nav" id="page-nav">
+    <a class="nav-btn disabled" id="nav-prev">← prev</a>
+    <span class="nav-center"><a href="index.html">↑ contents</a></span>
+    <a class="nav-btn disabled" id="nav-next">next →</a>
+  </div>
+</div>
+
+<footer>
+  Japanese text: <em>Genji Monogatari</em>, Murasaki Shikibu, c. 1008 · Public domain ·
+  English: Arthur Waley (1925) · Public domain ·
+  Glosses compiled for study ·
+  Scholarly annotation: <a href="https://genji.auburn.edu" target="_blank">genji.auburn.edu</a> (Chris Kern)
+</footer>
+
+<!-- Load registry first, then page data, then engine -->
+<script src="data/registry.js"></script>
+<script id="page-data-script"></script>
+<script src="genji.js"></script>
+</body>
+</html>
