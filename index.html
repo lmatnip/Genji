@@ -7,58 +7,75 @@
 <link rel="stylesheet" href="genji.css">
 </head>
 <body>
-
 <div class="masthead">
   <span class="masthead-jp">源氏物語</span>
   <span class="masthead-sub">The Tale of Genji · Murasaki Shikibu · c. 1008</span>
   <span class="masthead-section" style="font-style:normal;letter-spacing:.15em;font-size:1rem;">Parallel Text Reader</span>
 </div>
-
 <div class="main">
-  <div class="index-intro" id="about-text"></div>
-  <div id="toc-content"></div>
+  <div class="index-intro">A parallel classical Japanese / English reader for Chapter 1 (桐壺, Kiritsubo). Japanese text is public domain. English translation by Arthur Waley (1925), public domain. Grammatical glosses compiled for study purposes. For full scholarly annotation see <a href='https://genji.auburn.edu' target='_blank'>genji.auburn.edu</a> (Chris Kern).</div>
+  
+<div class="toc-chapter-block">
+  <div class="toc-chapter-header">
+    <span class="jp">桐壺</span>
+    <span class="en">Kiritsubo · Chapter 1</span>
+  </div>
+  
+<div class="toc-section-group">
+  <div class="toc-section-title">I. The Emperor and Kiritsubo <span class="jp">· 帝と桐壺更衣</span></div>
+  <div class="toc-pages"><a href="ch1-i-1.html">I · 1</a> <a href="ch1-i-2.html">I · 2</a> <a href="ch1-i-3.html">I · 3</a> <a href="ch1-i-4.html">I · 4</a> </div>
 </div>
-
+<div class="toc-section-group">
+  <div class="toc-section-title">II. The Birth of Genji <span class="jp">· 源氏の誕生</span></div>
+  <div class="toc-pages"><a href="ch1-ii-1.html">II · 1</a> <a href="ch1-ii-2.html">II · 2</a> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">III. Genji Turns Three <span class="jp">· 源氏三歳</span></div>
+  <div class="toc-pages"><a href="ch1-iii.html">III</a> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">IV. The Illness and Death of Kiritsubo <span class="jp">· 桐壺の死</span></div>
+  <div class="toc-pages"><a href="ch1-iv-1.html">IV · 1</a> <a href="ch1-iv-2.html">IV · 2</a> <a href="ch1-iv-3.html">IV · 3</a> <a href="ch1-iv-4.html">IV · 4</a> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">V. Kiritsubo's Funeral <span class="jp">· 桐壺の葬儀</span></div>
+  <div class="toc-pages"><a href="ch1-v-1.html">V · 1</a> <a href="ch1-v-2.html">V · 2</a> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">VI. Yugei no Myōbu Visits Kiritsubo's Mother <span class="jp">· 靫負命婦の訪問</span></div>
+  <div class="toc-pages"><span class="unpub">VI</span> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">VII. Myōbu Returns; the Emperor's Sorrow <span class="jp">· 帝の悲しみ</span></div>
+  <div class="toc-pages"><span class="unpub">VII</span> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">VIII. Genji Comes to the Palace <span class="jp">· 源氏の入内</span></div>
+  <div class="toc-pages"><span class="unpub">VIII</span> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">IX. Genji Visits the Physiognomist <span class="jp">· 観相</span></div>
+  <div class="toc-pages"><span class="unpub">IX</span> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">X. Fujitsubo Comes to the Palace <span class="jp">· 藤壺の入内</span></div>
+  <div class="toc-pages"><span class="unpub">X</span> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">XI. Genji's Coming of Age <span class="jp">· 源氏の元服</span></div>
+  <div class="toc-pages"><span class="unpub">XI</span> </div>
+</div>
+<div class="toc-section-group">
+  <div class="toc-section-title">XII. Epilogue <span class="jp">· 後記</span></div>
+  <div class="toc-pages"><span class="unpub">XII</span> </div>
+</div>
+</div>
+</div>
 <footer>
   Japanese text: <em>Genji Monogatari</em>, Murasaki Shikibu, c. 1008 · Public domain ·
   English: Arthur Waley (1925) · Public domain ·
   Glosses compiled for study ·
-  Scholarly annotation: <a href="https://genji.auburn.edu" target="_blank">genji.auburn.edu</a> (Chris Kern)
+  Annotation: <a href="https://genji.auburn.edu" target="_blank">genji.auburn.edu</a> (Chris Kern)
 </footer>
-
-<script src="data/registry.js"></script>
-<script>
-document.getElementById('about-text').innerHTML = window.GENJI_REGISTRY.meta.about;
-
-var toc = document.getElementById('toc-content');
-
-window.GENJI_REGISTRY.chapters.forEach(function(ch) {
-  var block = document.createElement('div');
-  block.className = 'toc-chapter-block';
-
-  var header = '<div class="toc-chapter-header">'
-    + '<span class="jp">' + ch.title_jp + '</span>'
-    + '<span class="en">' + ch.title_en + '</span>'
-    + '</div>';
-
-  var sections = ch.sections.map(function(sec) {
-    var pages = sec.pages.map(function(p) {
-      if (p.published) {
-        return '<a href="reader.html?page=' + p.id + '">' + p.short + '</a>';
-      } else {
-        return '<span class="unpub">' + p.short + '</span>';
-      }
-    }).join('');
-
-    return '<div class="toc-section-group">'
-      + '<div class="toc-section-title">' + sec.label + ' <span class="jp">· ' + sec.label_jp + '</span></div>'
-      + '<div class="toc-pages">' + pages + '</div>'
-      + '</div>';
-  }).join('');
-
-  block.innerHTML = header + sections;
-  toc.appendChild(block);
-});
-</script>
 </body>
 </html>

@@ -1,0 +1,20 @@
+PAGE = {
+    "id": "ch1-i-3",
+    "section_label": "I. The Emperor and Kiritsubo (3)",
+    "section_label_jp": "帝と桐壺更衣",
+    "intro": "",
+    "passages": [{"jp": '<span class="word" data-gloss="kandachime">上達部</span>、上人などもあいなく目を側めつつ、「いと<span class="word" data-gloss="mabayuki">まばゆき</span>人の御おぼえなり。<span class="word" data-gloss="morokoshi">唐土</span>にも、かかる事の起こりにこそ、世も乱れ、悪しかりけれ」と、やうやう天の下にもあぢきなう、人のもてなやみぐさになりて、<span class="word" data-gloss="youkihi">楊貴妃</span>の<span class="word" data-gloss="tameshi">例</span>も引き出でつべくなりゆくに、いとはしたなきこと多かれど、<span class="word" data-gloss="katajike">かたじけなき</span>御心ばへのたぐひなきを頼みにてまじらひたまふ。',
+      "en": "The higher officials and privy gentlemen too could not but look askance. 'His Majesty's partiality for this lady,' they whispered, 'seems to be carrying him to lengths that can only lead to trouble. Things like this have happened before, even in China, and they have always had the most lamentable results.' And indeed the scandal was now spreading even beyond the Palace, till at last people were saying that the story of Yang Kwei-fei was about to repeat itself. But the lady, finding in the Emperor's unfailing tenderness some consolation for the ill-will of those around her, bore with her unhappy life from day to day."}],
+    "glosses": {
+        "kandachime": {"word":"上達部","reading":"kandachime","def":"The senior nobles; the highest-ranking courtiers (3rd rank and above). They wield real political power and here disapprove of the Emperor's attachment.","grammar":"Appears with 上人 (殿上人: lesser nobles with palace access) to cover all elite courtiers. あいなく: helplessly/despite themselves — even they are compelled to react."},
+        "mabayuki": {"word":"まばゆき","reading":"mabayuki","def":"Dazzlingly bright; too brilliant to look at directly. Here: the Emperor's favor toward Kiritsubo is embarrassingly conspicuous.","grammar":"Rentaikei of まばゆし (classical adjective). Modifies 人の御おぼえ — 'the embarrassingly dazzling degree of favor shown to this person.'"},
+        "morokoshi": {"word":"唐土","reading":"morokoshi","def":"China; the Tang dynasty realm. The allusion is to Yang Guifei (楊貴妃) and Emperor Xuanzong — an Emperor whose infatuation caused civil catastrophe.","grammar":"Noun: 唐 (Tang/China) + 土 (land). The nobles' complaint is borrowed from Chinese court discourse — 目を側む appears in the 長恨歌伝 prose preface."},
+        "youkihi": {"word":"楊貴妃","reading":"yōkihi","def":"Yang Guifei (719–756 CE), the beloved consort of Tang Emperor Xuanzong. Her story — imperial obsession, the An Lushan Rebellion, her death — was one of East Asia's most famous cautionary tales, transmitted through Bai Juyi's 長恨歌.","grammar":"Proper noun. The 長恨歌 (Chōgonka) was read throughout Heian Japan. Murasaki Shikibu establishes the parallel deliberately — and later in this chapter the Emperor views paintings of the Yang Guifei story."},
+        "tameshi": {"word":"例","reading":"tameshi / rei","def":"Precedent; example; cautionary tale. 楊貴妃の例も引き出でつべく = 'it was becoming such that the Yang Guifei precedent would have to be invoked.'","grammar":"Noun. Two distinct uses: 例の = 'as usual'; 例 alone = 'a historical cautionary precedent.' The courtiers earlier called Kiritsubo '世のためし' — now the Yang Guifei parallel is named explicitly."},
+        "katajike": {"word":"かたじけなき","reading":"katajokenaki","def":"Gracious beyond one's deserving; august. 御心ばへのたぐひなき = 'the peerlessness of his gracious care.' Kiritsubo relies entirely on the Emperor's love since she has no political support.","grammar":"Rentaikei of かたじけなし. 御心ばへ = the Emperor's disposition/care. たぐひなき = 'peerless, without equal.'"},
+    },
+    "grammar_notes": [
+        {"jp":"〜にこそ〜けれ","reading":"ni koso…kere","note":"Emphatic こそ + 已然形 (izenkei) ending. こそ at the start of a clause requires the verb to take its izenkei form (here: けれ from けり). Marks the nobles' forceful assertion."},
+        {"jp":"〜つべく","reading":"tsubeku","note":"つ (perfective) + べく (probability, adverbial). 引き出でつべくなりゆく = 'it was becoming such that [the Yang Guifei comparison] would inevitably be brought up.' Strong near-certainty."},
+    ],
+}

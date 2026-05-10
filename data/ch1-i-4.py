@@ -1,0 +1,22 @@
+PAGE = {
+    "id": "ch1-i-4",
+    "section_label": "I. The Emperor and Kiritsubo (4)",
+    "section_label_jp": "帝と桐壺更衣",
+    "intro": "",
+    "passages": [{"jp": '<span class="word" data-gloss="chichi">父</span>の<span class="word" data-gloss="dainagon">大納言</span>は亡くなりて、母<span class="word" data-gloss="kita">北の方</span>なむ<span class="word" data-gloss="inishie">いにしへ</span>の人の<span class="word" data-gloss="yoshiaru">よしある</span>にて、親うち具し、さしあたりて世のおぼえはなやかなる御方がたにもいたう劣らず、なにごとの儀式をももてなしたまひけれど、とりたててはかばかしき後見しなければ、事ある時は、なほ<span class="word" data-gloss="yoridokoro">拠り所</span>なく<span class="word" data-gloss="kbosoge2">心細げなり</span>。',
+      "en": "Her father, the Lord Lieutenant of the Province, was dead. Her mother, a woman of good family, had done her best to give the girl a training in all the accomplishments usual at Court, so that though her position was not of the first brilliance, none could find fault with her breeding. But she had no strong support in the world, and whenever it came to a question of precedence in some matter of Court etiquette, she was invariably thrust aside."}],
+    "glosses": {
+        "chichi": {"word":"父","reading":"chichi","def":"Father. Kiritsubo's father (a Grand Counselor) died before the story begins, leaving her without the political backing other ladies possessed.","grammar":"Plain noun — not the honorific 御父 used for imperial figures. The absent father is the structural explanation for Kiritsubo's vulnerability."},
+        "dainagon": {"word":"大納言","reading":"dainagon","def":"Grand Counselor — a high advisory rank, below Minister (大臣) but above Middle Counselor (中納言). High enough that a daughter could theoretically become Empress; not high enough to protect Kiritsubo without him.","grammar":"Compound: 大 (great) + 納言 (counselor). A senior court rank. Historical records confirm daughters of 大納言 could become Empresses — Kiritsubo's tragedy is not rank itself but her father's death."},
+        "kita": {"word":"北の方","reading":"kita no kata","def":"The principal wife; 'the lady of the north [quarters].' A Heian conventional term for a nobleman's main wife — the north wing of the mansion was traditionally her residence.","grammar":"Compound: 北 (north) + の + 方. The なむ particle following marks her as the key subject with emphasis: 'It was her mother, you see…'"},
+        "inishie": {"word":"いにしへ","reading":"inishie","def":"The old days; ancient times. Modifying よしある: 'being of ancient refined lineage.' The family has distinguished old blood even though current political power has waned.","grammar":"Classical noun for 'the past/old times,' often nostalgic. Establishes that Kiritsubo's mother has genuine breeding."},
+        "yoshiaru": {"word":"よしある","reading":"yoshiaru","def":"Having refinement; being of good breeding; possessing taste and elegance. よし = cultured quality.","grammar":"Rentaikei of よしあり. 同格構文: いにしへの人 and よしある are both descriptors of the mother — 'a person of the old style who had refinement.'"},
+        "yoridokoro": {"word":"拠り所","reading":"yoridokoro","def":"Support; something firm to rely on. 拠り所なく = 'having no one to rely on.' Without a father or powerful backing, Kiritsubo has no support in moments of crisis.","grammar":"Compound: 拠る (to rely on) + 所 (place/thing). なく: adverbial negative."},
+        "kbosoge2": {"word":"心細げなり","reading":"kokorobosogenari","def":"Appears lonely; seems forlorn. げ marks outward appearance, not inner state. Kiritsubo is described throughout through others' perception, not direct interior access.","grammar":"心細し + げ (appearance suffix) + なり (copula). Second use of this phrasing in the chapter — consistency signals a characteristic narratorial pattern."},
+    },
+    "grammar_notes": [
+        {"jp":"なむ (係助詞)","reading":"namu","note":"Emphatic topic-marking particle. 母北の方なむ = 'It was her mother, you see…' Draws attention to the subject and marks an explanation or elaboration."},
+        {"jp":"同格構文","reading":"dōkaku kōbun","note":"Appositive construction: two noun phrases both describing the same referent. いにしへの人のよしある: both いにしへの人 and よしある describe the mother simultaneously."},
+        {"jp":"〜しなければ","reading":"shinakereba","note":"Classical conditional negative: 'since there was no [X].' はかばかしき後見しなければ = 'since there was no firm backing.' し here is the emphatic particle, not the verb す."},
+    ],
+}

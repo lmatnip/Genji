@@ -1,0 +1,20 @@
+PAGE = {
+    "id": "ch1-v-2",
+    "section_label": "V. Kiritsubo's Funeral (2)",
+    "section_label_jp": "桐壺の葬儀",
+    "intro": "",
+    "passages": [{"jp": '<span class="word" data-gloss="kagiri3">限り</span>あれば、例の作法に修めたてまつるを、母北の方、同じ<span class="word" data-gloss="kemuri">煙</span>にのぼりなむと、泣きこがれたまひて、御送りの女房の車に慕ひ乗りたまひて、<span class="word" data-gloss="otagi">愛宕</span>といふ所にいといかめしうその作法したるに、おはし着きたる心地、いかばかりかはありけむ。「むなしき御骸を見る見る、なほおはするものと思ふが、いとかひなければ、灰になりたまはむを見たてまつりて、今は亡き人と、<span class="word" data-gloss="hitaburu">ひたぶるに</span>思ひなりなむ」と、さかしうのたまひつれど、<span class="word" data-gloss="marobi">車よりも落ちぬべうまろびたまへば</span>、さは思ひつかしと、人々もてわづらひきこゆ。',
+      "en": "The funeral rites were performed according to the custom of the time, and so all was soon over. The mother of the dead lady had asked permission to go to the ceremony, and arrived just as it was at its height. 'It is all so strange and terrible,' she said; 'I thought I could not believe she was really dead till I saw her lying there. Yet now I feel I shall not wholly believe it till I have seen the smoke of the burning.' So she went to Toribe Moor, where the business was transacted and wept so bitterly that her ladies feared she had gone out of her mind."}],
+    "glosses": {
+        "kagiri3": {"word":"限り","reading":"kagiri","def":"Rules; prescribed rites. 限りあれば、例の作法に = 'because there were rules, according to the customary rites.' The final appearance of the chapter's keyword: even in death, 限り governs.","grammar":"Kern reads 例の作法 ('customary rites') as the narrator's pointed comment — Kiritsubo receives only what her rank entitles her to, nothing more."},
+        "kemuri": {"word":"煙","reading":"kemuri","def":"Smoke; the smoke of cremation. 同じ煙にのぼりなむ = 'I wish to rise on the same smoke' — to die and be cremated with her daughter.","grammar":"泣きこがれたまひて: 泣く (weep) + こがれる (yearn/smolder) — a 縁語 (associated word) with 煙 (smoke), since こがれる can mean to be consumed by fire. Intentional poetic resonance."},
+        "otagi": {"word":"愛宕","reading":"otagi","def":"Toribeno; the cremation ground northeast of the Heian capital. おはし着きたる心地、いかばかりかはありけむ = 'what must her feelings have been when she arrived there?' The narrator asks rather than tells.","grammar":"いかばかりかはありけむ: 'how much [feeling] must there have been?' — a rhetorical question inviting the reader's imagination."},
+        "hitaburu": {"word":"ひたぶるに","reading":"hitaburuni","def":"Earnestly; wholeheartedly; resolutely. ひたぶるに思ひなりなむ = 'let me earnestly come to believe [she is dead].' The mother resolves to witness the cremation to force herself to accept reality.","grammar":"Adverb: ひたぶる = wholehearted, single-minded. 思ひなりなむ: 思ひ + なる (to become) + なむ (volitional). Her stated composure (さかしうのたまひつれど) immediately collapses."},
+        "marobi": {"word":"車よりも落ちぬべうまろびたまへば","reading":"kuruma yori mo ochinu beu marobiTamaHeba","def":"'Since she stumbled and nearly fell from the cart.' まろぶ = to stumble, tumble. The mother's stated composure instantly dissolves into physical collapse.","grammar":"落ちぬべう: 落ちぬ + べう (probability, adverbial): 'on the verge of falling.' まろびたまへば: + ば (because/since). さは思ひつかし: 'I thought so!' — the ladies' dry, unsurprised response."},
+    },
+    "grammar_notes": [
+        {"jp":"同じ煙にのぼりなむ","reading":"onaji kemuri ni nobori namu","note":"'I wish to rise on the same smoke [as my daughter].' なむ is the volitional particle expressing strong personal wish. The mother wants to die with her daughter — admirable and alarming in equal measure."},
+        {"jp":"さかしうのたまひつれど","reading":"sakashiu notamaHituredo","note":"'She said [it] composedly, but.' さかしう = rationally, sensibly. のたまひつれど: honorific + つれ (perfective izenkei) + ど (concessive: 'although'). The contrast between composed words and physical collapse is the passage's emotional pivot."},
+        {"jp":"さは思ひつかし","reading":"sa wa omohitukasi","note":"'I thought so!' Almost dry: the ladies had expected this. Their short, unsurprised response gives the scene an unexpected moment of human realism amid the grief."},
+    ],
+}

@@ -1,0 +1,22 @@
+PAGE = {
+    "id": "ch1-iv-1",
+    "section_label": "IV. The Illness and Death of Kiritsubo (1)",
+    "section_label_jp": "桐壺の死",
+    "intro": "",
+    "passages": [{"jp": 'その年の夏、<span class="word" data-gloss="miyasudo">御息所</span>、はかなき心地にわづらひて、<span class="word" data-gloss="makade">まかで</span>なむとしたまふを、<span class="word" data-gloss="itoma">暇</span>さらに許させたまはず。年ごろ、常の<span class="word" data-gloss="atsushi2">篤しさ</span>になりたまへれば、御目馴れて、「なほしばしこころみよ」とのみのたまはするに、日々に<span class="word" data-gloss="omori">重り</span>たまひて、ただ五六日のほどにいと弱うなれば、母君泣く泣く<span class="word" data-gloss="sou">奏して</span>、まかでさせたてまつりたまふ。かかる折にも、あるまじき<span class="word" data-gloss="haji">恥</span>もこそと心づかひして、御子をば留めたてまつりて、忍びてぞ出でたまふ。',
+      "en": "The following summer it became apparent that her health was seriously impaired. She wished to retire from the Palace, but the Emperor would not hear of it. For years now she had been ill so continuously that he had grown accustomed to it, and merely said 'Wait a little while.' But day by day she grew worse; and though it was only some five or six days since she had taken to her bed, she was now so desperately ill that her mother came to the Palace and with many tears begged that she might be allowed to go home. Even in such an hour she did not forget to think what misfortune such a departure might bring upon her, and it was secretly, leaving Genji behind, that she slipped away."}],
+    "glosses": {
+        "miyasudo": {"word":"御息所","reading":"miyasudokoro","def":"Haven; a woman who has borne a child to an Emperor or Heir Apparent. This is the first time Kiritsubo is called by this title — earned by bearing Genji. Marks a shift in her narrative status.","grammar":"御 + 息 (breath/life/child) + 所 (place/person). A specific Heian title. The change of address signals time has passed since Genji's birth."},
+        "makade": {"word":"まかで","reading":"makade","def":"To leave [a high-status location]; to withdraw from the palace. まかでなむとす = 'attempted to leave the palace.'","grammar":"Ren'yōkei of まかづ. A verb for departure from an exalted place. なむとす = ようとする (modern), indicating intention/attempt. The を that follows marks the Emperor's refusal as a response."},
+        "itoma": {"word":"暇","reading":"itoma","def":"Permission to leave; leave of absence. 暇を許す = to grant permission to depart. さらに許させたまはず: 'would not permit [her departure] at all.'","grammar":"Noun. さらに + negative = 'not at all, absolutely not.' 許させたまはず: causative させ + honorific たまは + negative ず."},
+        "atsushi2": {"word":"篤しさ","reading":"atsushisa","def":"Seriousness of illness; grave condition. 常の篤しさになりたまへれば = 'because she had regularly become gravely ill' — the Emperor has grown desensitized to her deterioration.","grammar":"Noun form of 篤し. 常の篤しさになりたまへれば: 御目馴れて follows — the conditional ば marks this as the reason for his complacency."},
+        "omori": {"word":"重り","reading":"omori","def":"To grow worse; to become heavier [in illness]. 日々に重りたまひて = 'growing worse day by day.'","grammar":"Ren'yōkei of 重る (to grow heavy/worse). 日々に = 'day by day.' たまひ: honorific for Kiritsubo — even in dying, she receives the narrator's honorific voice."},
+        "sou": {"word":"奏して","reading":"sōshite","def":"To petition [the Emperor]; to speak humbly to the Emperor. 奏す is reserved for addresses to the Emperor. Kiritsubo's mother petitions him in tears.","grammar":"Te-form of 奏す — a specific humble verb for addressing the Emperor. Distinct from 申す (used for other superiors)."},
+        "haji": {"word":"恥","reading":"haji","def":"Disgrace; shame. あるまじき恥もこそ = 'fearing there would be an impermissible disgrace.' Kiritsubo worries about the dirty tricks jealous ladies might play on her.","grammar":"Noun. もこそ: particle sequence expressing apprehension about a potential bad outcome. あるまじき = 'impermissible' (rentaikei of negative べし)."},
+    },
+    "grammar_notes": [
+        {"jp":"〜なむとす","reading":"namu to su","note":"Intentional auxiliary: 'attempts to; intends to.' まかでなむとす = 'attempts to leave.' Equivalent of modern ようとする."},
+        {"jp":"もこそ","reading":"mo koso","note":"Apprehensive particle sequence: 'fearing that [X] might happen.' あるまじき恥もこそ = 'worrying that an impermissible disgrace might occur.'"},
+        {"jp":"忍びてぞ","reading":"shinobite zo","note":"忍ぶ (to do secretly) + ぞ (emphatic). 忍びてぞ出でたまふ = 'departed in secret.' Paradoxically, this 'secret' departure is followed immediately by a scene between Kiritsubo and the Emperor."},
+    ],
+}
